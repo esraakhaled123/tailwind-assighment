@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+
+ @theme{
+  --color-main:#1ABC9C;
+  --color-secondary:#2C3E50;
+}
+
+.active{
+  padding: 10px 20px;
+  background-color: #1ABC9C ;
+  border-radius: 10px;
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
